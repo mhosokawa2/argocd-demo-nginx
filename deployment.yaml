@@ -4,6 +4,8 @@ metadata:
   name: demo-nginx
   labels:
     app: demo-nginx
+  annotations:
+    argocd/app-name: demo-nginx
 spec:
   replicas: 1
   selector:
@@ -19,3 +21,4 @@ spec:
         image: nginx:1.25
         ports:
         - containerPort: 80
+
