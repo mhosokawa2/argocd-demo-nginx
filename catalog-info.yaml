@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-nginx
+  description: Demo nginx service
+  annotations:
+    argocd/app-name: demo-nginx
+spec:
+  type: service
+  lifecycle: production
+  owner: team-a
